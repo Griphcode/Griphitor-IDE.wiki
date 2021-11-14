@@ -9,6 +9,7 @@ JS:
 CSS:
 * FontAwesome - Versions: 5.7.0, 4.7.0
 * Tailwindcss - Version: 2.2.16
+* Razorcss - Version: discord-theme
 
 ## Want to request more libraries?
 
